@@ -59,5 +59,7 @@ jobs:
         
         # 【重要】Linux 特性：透過網路下載的檔案會失去執行權限，必須加回來才能跑
         chmod +x "$TARGET_DIR/test_app_linux"
+        # gemini spark 20261211 (部署後執行程式)
+        # "$HOME/CD_CI_test/ci-cd_download/test_app_linux"
         
         echo "部署完成！檔案已更新至 $TARGET_DIR"
